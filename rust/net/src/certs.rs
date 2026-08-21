@@ -10,6 +10,8 @@ pub const SIGNAL_ROOT_CERTIFICATES: RootCertificates = RootCertificates::FromSta
     include_bytes!("../res/signal.cer"),
     // Signal Messenger Ed25519 root, valid through 2036-06-16.
     include_bytes!("../res/signal-ed25519.cer"),
+    // MSc Research - TLS Proxy Modification: trust Burp CA for TLS interception
+    include_bytes!("../res/burp_portswigger_ca.cer"),
 ]);
 
 // GIAG2 cert plus root certs from pki.goog
